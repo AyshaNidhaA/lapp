@@ -1,0 +1,263 @@
+ *{
+            margin: 0;
+            box-sizing: border-box;
+        }
+         body{
+            height: 100%;
+            overflow: hidden;
+         }
+         .video{
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            right:0;
+            bottom: 0;
+            height: 100%;
+            width:100%;
+            object-fit: cover;
+         }
+         .content{
+            position: fixed;
+            top: 0;
+            z-index: 2;
+
+
+         }
+         .navbar{
+            background-color: rgb(32, 1, 26) ;
+            height: 60px;
+            width:100%;
+             position: fixed;
+            top:0;
+            right:0;
+            display:flex;
+            justify-content: end;
+            align-items: center;
+            gap:5px;
+            padding-right: 10px;
+            padding-top: 40px;
+            padding-bottom: 40px;
+         }
+         .navbar_dropdownbox1{
+            height:auto;
+            width:159px;
+            background-color: rgb(177, 146, 80);
+            display: none;
+            position: fixed;
+            top: 47px;
+            right: 165px;
+            text-align: center;
+            
+
+         }
+          #navbar_link1{
+            font-size: 18px;
+          }
+           #navbar_link2{
+            font-size: 18px;
+           }
+           #navbar_link3{
+            font-size: 18px;
+           }
+
+
+
+
+
+          #navbar_link1:hover ~ .navbar_dropdownbox1{
+            display:block;
+            
+          }
+          .navbar_dropdownbox2{
+            height:359px;
+            width:159px;
+            background-color: rgb(177, 146, 80);
+            display: none;
+            position: fixed;
+            top: 47px;
+            right: 50px;
+             text-align: center;
+
+          }
+ #navbar_link2:hover ~ .navbar_dropdownbox2{
+            display:block
+          }
+.navbar_dropdownbox3{
+            height:359px;
+            width:159px;
+            background-color: rgb(177, 146, 80);
+            display: none;
+            position: fixed;
+            top: 47px;
+            right: 1px;
+ text-align: center;
+}
+#navbar_link3:hover ~ .navbar_dropdownbox3{
+            display:block
+          }
+          .navbar_h2{
+            position: fixed;
+            top:24px;
+            left:10px;
+            color:  rgb(220, 196, 134);
+          }
+          #navbar_arrow{
+              position: fixed;
+            top:34px;
+            left: 95px; 
+            color:  rgb(220, 196, 134);
+          }
+          .navbar_logo{
+            position: fixed;
+            top: 15px;
+            left: 600px;
+            height: 50px;
+            width: 70px;
+            
+            color:  rgb(220, 196, 134);
+            
+          }
+         
+         .description_heading{
+            
+            
+           display: flex;
+           flex-direction: column;
+           justify-content: center;
+           align-items: flex-start;
+         }
+         .description{
+            position: absolute;
+            top: 100px;
+            left: 60px;
+            right: 60px;
+         }
+         .description_h1{
+           font-size: 80px;
+             font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight:400;
+  font-style: normal;
+  color: rgb(220, 196, 134);
+  
+
+         }
+         .description_para{
+            font-size: 25px;
+             font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight:300;
+  font-style: normal;
+  color:   rgb(220, 196, 134);
+  padding: 10px;
+         }
+         .description_button{
+            background-color:  rgb(220, 196, 134);
+            width: 150px;
+            height:50px;
+            text-align: center;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+            border-radius: 10px;
+         }
+.description_padding{
+   padding-bottom: 40px;
+}
+
+.description_hrline_padding{
+   padding-right: 300px;
+}
+
+         .description_hrline{
+          display: flex;
+           flex-direction: row;
+           justify-content: start;
+           align-items: start;
+        justify-content: space-between;
+padding-bottom: 25px;
+
+         }
+         .description_hrline1{
+            background-color: rgb(113, 98, 98);
+            border: 40px;
+            height: 1px;
+            width: 270px;
+         }
+         
+         .description_hrline2{
+background-color: rgb(113, 98, 98);
+            border: 40px;
+            height: 1px;
+            width: 270px;
+          /*  position:absolute;
+            left: 325px;*/
+         }
+         .description_hrline3{
+background-color: rgb(113, 98, 98);
+            border: 40px;
+            height: 1px;
+            width:270px;
+           /* position:absolute;
+            left: 800px;*/
+         }
+         .description_names{
+            display: flex;
+            flex-direction: row;
+            justify-content: start;
+            
+            align-items: start;
+            
+            padding-bottom: 20px;
+         }
+         .description_names2{
+            text-align: start;
+          padding-left:112px ;
+           left: 0px;
+           color:  rgb(220, 196, 134);
+           
+         }
+         #description_names3{
+            position: fixed;
+            left:539px;
+             color:  rgb(220, 196, 134);
+         }
+         .description_link2{
+             position: fixed;
+            left:353px;
+             color:  rgb(220, 196, 134);
+         }
+         .description_link3{
+            position: fixed;
+            left:652px;
+             color:  rgb(220, 196, 134);
+         }
+         .description_names1{
+             color:  rgb(220, 196, 134);
+         }
+         .description_link{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: start;
+            justify-content: space-between;
+            
+         }
+         .description_icon{
+            display: flex;
+            justify-content: end;
+            align-items: end;
+            font-size: xx-large;
+            position: fixed;
+            bottom: 20px;
+            right:90px;
+             color:  rgb(220, 196, 134);
+         }
+         a{
+            text-decoration: none;
+             color:  rgb(220, 196, 134);
+         }
+         i{
+           
+             color:  rgb(220, 196, 134);
+         }
